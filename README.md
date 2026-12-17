@@ -1,4 +1,5 @@
 # calculator-app
+
 # English
 
 I wrote this calculator back when I was learning to program in Python - more precisely, in 2024. It’s quite simple, designed in a black‑and‑orange style, and supports operations such as factorial and root extraction. It seems to work. There were several versions before it, each of which was gradually refined
