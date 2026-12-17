@@ -11,7 +11,9 @@ In version 2.1, I changed the colors to the final ones - a black‑and‑orange 
 
 And the last version - 2.2 - became the final one. In it, I fixed some issues that annoyed me in the previous version. But, to be honest, I don’t remember exactly what the problems were :)
 
-That’s how I ended up with my first app. (Like all programmers, I started…)
+That’s how I ended up with my first app. (Like all programmers, I started...)
+
+P.S. Back then, I already knew about GitHub, but for some reason I didn’t publish this project. I guess I was just afraid...
 
 # Русский
 
@@ -26,3 +28,5 @@ That’s how I ended up with my first app. (Like all programmers, I started…)
 И последняя версия - 2.2 - стала итоговой. В ней я исправил кое-какие моменты, которые бесили меня в прошлой версии. Но, если быть честным, какие именно проблемы были, я не помню :)
 
 Вот так у меня и вышло моё первое приложение. Как и все программисты, начал я свой путь с калькулятора (надеюсь, как все программисты)
+
+P.S. Тогда я уже знал о GitHub, но по какой-то причине не стал публиковать этот проект. Видимо, просто боялся...
